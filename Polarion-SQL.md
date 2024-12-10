@@ -53,7 +53,16 @@ codes-->countries
 # 2. Intro SQL in Polarion
 <details markdown='1'><summary>In Polarion the basic query technology is Lucent but can be extendedor replaced by SQL queries. </summary>
 
+## Polarion data storage
+- Subversion (svn) stores Polarion data in XML format
+- Postgres database for storing the Polarion index for fast query-ing
+- Workspace for caching dedicated files
+
+<img src="https://wiki.postgresql.org/images/3/30/PostgreSQL_logo.3colors.120x120.png">Postgress database</img>
+
 ## Polarion database model
+[[https://bettersoftwarecode.files.wordpress.com/2020/06/image-30.png]]
+
 
 ## Polarion tables subset
 
@@ -82,7 +91,7 @@ codes-->countries
 # 4. Advanced funtions
  <details markdown='1'><summary>SQL has an extended set for making sopnisticated queries</summary>
 ## (P)SQL functions
-<img src="https://wiki.postgresql.org/images/3/30/PostgreSQL_logo.3colors.120x120.png">Postgress Functions</img>
+
 
 ## Frequently used functions
  |function|Meaning|example|
