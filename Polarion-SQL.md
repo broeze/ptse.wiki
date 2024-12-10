@@ -40,7 +40,7 @@ codes-->countries
 ```
 
 ## Sample Queries
-|need|qiery|
+|need|query|
 |----|----|
 |Filter on columns|All continemts in countries|SELECT continent FROM countries|
 |Filter on special  olumn value|All countries in Europe|SELCT country <br/> FROM countries <br/>WHERE continent = 'Europe'|
@@ -76,21 +76,28 @@ codes-->countries
 
 
 # 3. Where can SQL be used in Polarion
-<details markdown='1'><summary>Qjerying in Polarion  an be done at multiple locations</summary>
-- Tracker, combined with Lucene (hint: SQL:(....))
-- Widgets
-- API:
-	- Velocitiy scripting, queryWorkItems, searchInstances
-	- Javascript (out of scope)
-	- Rest API (out of scope)
--  Postgress database, the Polarion index database
+<details open markdown='1'><summary>Qjerying in Polarion  an be done at multiple locations</summary>
+
+
+- Everywhere Lucene can be used (embedded by SQL:())
+   
+- In velocity scripting for example, assume we have #set($sqlQuery = SELECT * from WORKITEM where WORKITEM.C_TYPE='requirement')
+  - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/alm/tracker/[ITrackerService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/alm/tracker/ITrackerService.html#queryWorkItems(java.lang.String,java.lang.String).html#queryWorkItems(java.lang.String,java.lang.String)">queryWorkitems</a>("type:requirement AND **SQL:**($sqlQuery","id")
+  - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/[IDataService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/IDataService.html#sqlSearch(java.lang.String)).html#sqlSearch(java.lang.String)">sqlSearch</a>($sqlQuery)
+  - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/[IDataService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/IDataService.html#searchInstances(java.lang.String,java.lang.String,java.lang.String)).html#searchInstances(java.lang.String,java.lang.String,java.lang.String)">searchInstances</a>("Workitems", SQL:($sqlQuery),"id")
+
+(Note: Be aware of scope issue which means SQL is applied to whole database instead of current project only (Security applies though) so project refinement is necessary)
+  
+
+*  Postgress database, the Polarion index database  
     psql -U polarion -p 5433. 
 </details>
 <img  width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
-# 4. Advanced funtions
- <details markdown='1'><summary>SQL has an extended set for making sopnisticated queries</summary>
+# 4. Advanced SQL functions
+ <details markdown='1'><summary>SQL has an extended set of functions for making sopnisticated queries</summary>
 ## (P)SQL functions
+
 
 
 ## Frequently used functions
@@ -101,12 +108,19 @@ codes-->countries
   
 </details>
 
-
 # 5. Applying math logic
 <details markdown='1'><summary>Mathematic logic rulesapply to sopnisticated comditions</summary>
+
+|Symbol|Meaning|
+|----|----|
+|$\neg$|NOT| 
+|A $\vee$ B|A OR B|
+|A $\wedge$ B|A AND B|
+|$\exists$ A|EXISTS| 
+
 </details>
 
-# 6. Combining SQL Queries
+# 6. Combining Lucent and SQL Queries
 <details markdown='1'><summary>Mathematic logic rulesapply to sopnisticated comditions</summary>
 </details>
  
