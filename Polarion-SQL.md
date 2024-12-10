@@ -109,14 +109,22 @@ codes-->countries
 </details>
 
 # 5. Applying math logic
-<details markdown='1'><summary>Mathematic logic rulesapply to sopnisticated comditions</summary>
+<details markdown='1'><summary>Mathematic logic rulesapply to sophisticated comditions</summary>
 
-|Symbol|Meaning|
-|----|----|
-|$\neg$|NOT| 
-|A $\vee$ B|A OR B|
-|A $\wedge$ B|A AND B|
-|$\exists$ A|EXISTS| 
+## Applicable to SQL conditions
+SQL Syntax
+   SELECT \<clause\>  
+   FROM \<tables\>  
+   WHERE **\<conditions\>**
+
+## Examples:
+
+|Symbol|Graph|Math|Meaning|SQL example|
+|----|----|----|----|----|
+|Disjunction|<img width=100  src="https://upload.wikimedia.org/wikipedia/commons/3/30/Venn0111.svg"/>|A $\vee$ B|A OR B| WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress'|
+|Conjunction|<img width=100  src="https://upload.wikimedia.org/wikipedia/commons/9/99/Venn0001.svg"/>|A $\wedge$ B|A AND B|WORKITEM.C_TYPE= 'requirement' AND<BR> WORKITEM.C_STATUS = 'progress' |
+|Negation|<img width=100 src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Aminb.png"/>|$\neg$|A AND NOT B |WORKITEM.C_TYPE= 'requirement' AND <BR>WORKITEM.C_STATUS = 'progress'  |
+
 
 </details>
 
