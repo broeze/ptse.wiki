@@ -66,7 +66,7 @@ codes-->countries
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 
-# Where can SQL be used in Polarion
+# 3. Where can SQL be used in Polarion
 <details markdown='1'><summary>Qjerying in Polarion  an be done at multiple locations</summary>
 - Tracker, combined with Lucene (hint: SQL:(....))
 - Widgets
@@ -82,6 +82,7 @@ codes-->countries
 # 4. Advanced funtions
  <details markdown='1'><summary>SQL has an extended set for making sopnisticated queries</summary>
 ## (P)SQL functions
+<img src="https://wiki.postgresql.org/images/3/30/PostgreSQL_logo.3colors.120x120.png">Postgress Functions</img>
 
 ## Frequently used functions
  |function|Meaning|example|
