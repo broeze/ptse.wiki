@@ -67,6 +67,21 @@ codes-->countries
 ## Polarion tables subset
 
 ## Apply basic SQL queries to Polarion
+### One table
+ |function|Query|
+ |----|----|
+|All projects|SELECT C_ID FROM project;|
+|All workitem identifiers|SELECT C_ID FROM workitem;|
+|All workitem information |SELECT * FROM workitem;|
+
+
+
+### multiple tables
+ |function|Query|
+ |----|----|
+|All workitem identifiers in a particular project|SELECT workitem.c_id FROM workitem, project WHERE workitem.FK_PROJECT = project.C_PK AND  project.C_ID = 'elibrary';|
+
+
 
 ## Polarion Lucene vs SQL
 
