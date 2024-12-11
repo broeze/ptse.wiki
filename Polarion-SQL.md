@@ -27,7 +27,7 @@ Organised by Professional in Tools for Systems Engineering (PTSE)
   
 # 1. SQL basics
 <details markdown='1'>
-<summary>Introduction to the **St**andardized **Q**uery and data manipulation **L**anguage for Relational databases. </summary>
+<summary>Introduction to the Standardized Query and data manipulation Language for Relational databases.</summary>
 
 ## Relational database
 A relational database consists of interrelated tables: 
@@ -84,7 +84,6 @@ codes-->countries
 ## Polarion database model
 [[https://bettersoftwarecode.files.wordpress.com/2020/06/image-30.png]]
 
-
 ## Polarion tables subset
 
 ## Apply basic SQL queries to Polarion
@@ -106,10 +105,23 @@ codes-->countries
 # 3. Where can SQL be used in Polarion
 <details markdown='1'><summary>SQL can be used to advance querying in several Polarion functions</summary>
 
-## Polarion Lucene vs SQL
-Everywhere Lucene can be used (embedded by SQL:())
+## SQL application
+SQL can be used wherever Lucene can be used:
 - Tracker
+- Global search?
 - Widgets
+- API
+
+## Lucene vs SQL
+|Characteristic|Lucene|SQL|
+|----|----|----|
+|Application|Traker, global search, widgets, wiki macro, API|Traker, global search, widgets, wiki macro, API|
+|Number of levels/tables|One level with fields and document.id and project.id added to workitem|Any depth|
+|Scope|Find workitems and modules/pages|
+|Additional functions|
+|Ease of use|Simple and guided|Complex and unguided|
+|
+
 
 
 - In velocity scripting for example, assume we have #set($sqlQuery = SELECT * from WORKITEM where WORKITEM.C_TYPE='requirement')
