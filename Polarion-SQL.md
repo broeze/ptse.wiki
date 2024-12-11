@@ -74,28 +74,23 @@ codes-->countries
 |All workitem identifiers|SELECT C_ID FROM workitem;|
 |All workitem information |SELECT * FROM workitem;|
 
-
-
 ### multiple tables
  |function|Query|
  |----|----|
 |All workitem identifiers in a particular project|SELECT workitem.c_id FROM workitem, project WHERE workitem.FK_PROJECT = project.C_PK AND  project.C_ID = 'elibrary';|
-
-
-
-## Polarion Lucene vs SQL
-
 </details>
 
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
-
 # 3. Where can SQL be used in Polarion
-<details open markdown='1'><summary>Qjerying in Polarion  an be done at multiple locations</summary>
+<details open markdown='1'><summary>SQL can be used to advance querying in several Polarion functions</summary>
+
+## Polarion Lucene vs SQL
+Everywhere Lucene can be used (embedded by SQL:())
+- Tracker
+- Widgets
 
 
-- Everywhere Lucene can be used (embedded by SQL:())
-   
 - In velocity scripting for example, assume we have #set($sqlQuery = SELECT * from WORKITEM where WORKITEM.C_TYPE='requirement')
   - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/alm/tracker/[ITrackerService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/alm/tracker/ITrackerService.html#queryWorkItems(java.lang.String,java.lang.String).html#queryWorkItems(java.lang.String,java.lang.String)">queryWorkitems</a>("type:requirement AND **SQL:**($sqlQuery","id")
   - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/[IDataService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/IDataService.html#sqlSearch(java.lang.String)).html#sqlSearch(java.lang.String)">sqlSearch</a>($sqlQuery)
