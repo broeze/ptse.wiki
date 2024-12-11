@@ -2,30 +2,44 @@
 
 # Introduction
 <details markdown='1'>
-<summary>Polarion SQL webinar</summary>
-
+<summary>Welcome to this Polarion SQL webinar.</summary>
 - Welcome: Organised by **P**rofessional in **T**ools for **S**ystems **E**ngineering (PTSE) 
   - owner Henk Broeze (INCOSE ESEP & OMG UML/SysML certified) 
   - broeze@ptse.nl
-- Objective:  Basics SQL & **How** and **Where** toe use SQL in Polarion queries, 
+- Objective of this webinar:  
+  - Introduction to SQL 
+  - **How** and **Where** to apply SQL to Polarion and use in Polarion queries, 
 - Logistics: Recording / share material?
-  - Duration: 45 min followed by Q&A on posted questions in Teams
+  - Duration max 1 hr: 45 min presentation followed by Q&A on posted Teams questions;
+  - Microphones are expected to be muted;
+- Warning: Using psql on the Polarion server can break your Polarion service when applying SQL updates. 
+  SQL update commands, i.e. CREATE/UPDATE/DROP, are beyond the scope of this webinar.
  </details>
  
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
   
-# 1. SQLbasics
+# 1. SQL basics
 <details markdown='1'>
-<summary>Standardized query and data manipulation language for Reltional databases. </summary>
+<summary>Introduction to the **St**andardized **Q**uery and data manipulation **L**anguage for Relational databases. </summary>
 
 ## Relational database
+A relational database consists of interrelated tables: 
+- Tables refer to other tables with foreign (FK) key fields pointing to the master table primary key. 
+- In Polarion the primary key (column) is in general the C_ID column. 
+- Foreign key columns are prefixed by FK_ and in general a format of: FK_<referenced table>. 
+
+## Database systems
+Well known database systems include:
+- Oracle
+- **Posgress**
+- MS SQL Server
+
 ## SQL Syntax
    SELECT \<clause\>  
    FROM \<tables\>  
    WHERE \<conditions\>  
    
-## Sample database
- 
+## Example database
  ```mermaid
  classDiagram
  class countries {
@@ -83,7 +97,7 @@ codes-->countries
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # 3. Where can SQL be used in Polarion
-<details open markdown='1'><summary>SQL can be used to advance querying in several Polarion functions</summary>
+<details markdown='1'><summary>SQL can be used to advance querying in several Polarion functions</summary>
 
 ## Polarion Lucene vs SQL
 Everywhere Lucene can be used (embedded by SQL:())
