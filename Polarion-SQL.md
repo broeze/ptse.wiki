@@ -104,7 +104,7 @@ codes-->countries
  |function|Meaning|example|
  |----|----|----|
  |COUNT|number of|SELECT COUNT(*) FROM countries;|
- |IN|value in a set|SELECT * FROM countries WHERE continent IN ("Europe", 'Asia");|
+ |IN|value in a set|SELECT * FROM countries WHERE continent IN ('Europe', 'Asia');|
 |LIKE|expression|SELECT continent FROM countries WHERE continent LIKE '%America%';|
 |DISTINCT|Unique values|SELECT distinct(continent) FROM countries WHERE continent LIKE '%America%';|
   
