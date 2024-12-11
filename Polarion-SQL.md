@@ -3,17 +3,24 @@
 # Introduction
 <details markdown='1'>
 <summary>Welcome to this Polarion SQL webinar.</summary>
-- Welcome: Organised by **P**rofessional in **T**ools for **S**ystems **E**ngineering (PTSE) 
+
+## Welcome 
+Organised by Professional in Tools for Systems Engineering (PTSE) 
   - owner Henk Broeze (INCOSE ESEP & OMG UML/SysML certified) 
   - broeze@ptse.nl
-- Objective of this webinar:  
+
+## Objective of this webinar:  
   - Introduction to SQL 
-  - **How** and **Where** to apply SQL to Polarion and use in Polarion queries, 
-- Logistics: Recording / share material?
-  - Duration max 1 hr: 45 min presentation followed by Q&A on posted Teams questions;
+  - **How** and **Where** to apply SQL to Polarion and use in Polarion queries.
+
+## Logistics: 
+  - Recording / share material?  
+  - Duration max 1 hr: 45 min presentation followed by Q&A on posted Teams questions;  
   - Microphones are expected to be muted;
-- Warning: Using psql on the Polarion server can break your Polarion service when applying SQL updates. 
-  SQL update commands, i.e. CREATE/UPDATE/DROP, are beyond the scope of this webinar.
+
+## Warning: 
+- Using psql on the Polarion server can break your Polarion service when applying SQL updates. 
+- SQL update commands, i.e. CREATE/UPDATE/DROP, are beyond the scope of this webinar.
  </details>
  
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
