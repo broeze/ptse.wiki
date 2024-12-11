@@ -98,7 +98,7 @@ codes-->countries
  |function|Query|
  |----|----|
 |All workitem identifiers in a particular project|SELECT workitem.c_id FROM workitem, project WHERE workitem.FK_PROJECT = project.C_PK AND  project.C_ID = 'elibrary';|
-|All testcases linked to a particular requirement||
+|All testcases linked to a particular requirement|STRUCT_WORKITEM_LINKEDWORKITEMS link WHERE link.FK_URI_P_WORKITEM = q.C_URI|
 </details>
 
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
