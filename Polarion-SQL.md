@@ -103,8 +103,10 @@ codes-->countries
 ## Frequently used functions
  |function|Meaning|example|
  |----|----|----|
- |COUNT|number of|SELECT COUNT(*)</br>FROM countries|
- |IN|value in a set|SELECT *</BR>FROM countries</br>WHERE continent IN ("Europe", 'Asia")
+ |COUNT|number of|SELECT COUNT(*) FROM countries;|
+ |IN|value in a set|SELECT * FROM countries WHERE continent IN ("Europe", 'Asia");|
+|LIKE|expression|SELECT continent FROM countries WHERE continent LIKE '%America%';|
+|DISTINCT|Unique values|SELECT distinct(continent) FROM countries WHERE continent LIKE '%America%';|
   
 </details>
 
