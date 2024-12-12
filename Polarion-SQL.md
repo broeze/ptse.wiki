@@ -152,6 +152,8 @@ SQL can be used wherever Lucene can be used:
 |LIKE|expression|SELECT continent FROM countries WHERE continent LIKE '%America%';|
 |DISTINCT|Unique values|SELECT distinct(continent) FROM countries WHERE continent LIKE '%America%';|
   
+[https://www.postgresql.org/docs/current/functions.html](Postgress functions)
+
 </details>
 
 # 5. Applying math logic
@@ -183,10 +185,11 @@ SQL Syntax
 # Conclusions
 <details markdown='1'><summary>Take away and next webinar</summary>
 - Powerfull and fast way for sophicated queries
-- No debug and no sytax error messages in Polarion
+- Drawback No debug options and weak sytax error messages in Polarion
+- Future options for AI 
 
-## Next webinar candidates:
-- Generate UML models from Polarion project configurations
+## Next PTSE webinar candidates:
+- Specification of Polarion project configurations with UML
 - Query Polarion with Python pandas, Rest API based
-- </details>
+</details>
 
