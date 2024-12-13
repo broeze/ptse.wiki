@@ -41,11 +41,6 @@ Well known database systems include:
 - **Posgress**
 - MS SQL Server
 
-## SQL Syntax
-   SELECT \<clause\>  
-   FROM \<tables\>  
-   WHERE \<conditions\>  
-   
 ## Example database
  ```mermaid
  classDiagram
@@ -60,6 +55,11 @@ country
 codes-->countries
 ```
 
+## SQL Syntax
+   SELECT \<clause\>  
+   FROM \<tables\>  
+   WHERE \<conditions\>  
+   
 ## Sample Queries
 |need|query|
 |----|----|
@@ -67,6 +67,7 @@ codes-->countries
 |Filter on special  olumn value|All countries in Europe|SELCT country <br/> FROM countries <br/>WHERE continent = 'Europe'|
 |Combine tables|All codes from Europe|SELECT code<br/> FROM countries, codes <br/> WHERE  countries.country =  codes.country|
 
+## Live DEMO
 </details>
 
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
@@ -81,10 +82,6 @@ codes-->countries
 
 <img src="https://wiki.postgresql.org/images/3/30/PostgreSQL_logo.3colors.120x120.png">Postgress database</img>
 
-## Polarion database model
-[[https://bettersoftwarecode.files.wordpress.com/2020/06/image-30.png]]
-
-## Polarion tables subset
 
 ## Apply basic SQL queries to Polarion
 ### One table
@@ -94,11 +91,23 @@ codes-->countries
 |All workitem identifiers|SELECT C_ID FROM workitem;|
 |All workitem information |SELECT * FROM workitem;|
 
+** DEMO **
+*  Postgress database, the Polarion index database  
+    psql -U polarion -p 5433.
+
 ### multiple tables
  |function|Query|
  |----|----|
 |All workitem identifiers in a particular project|SELECT workitem.c_id FROM workitem, project WHERE workitem.FK_PROJECT = project.C_PK AND  project.C_ID = 'elibrary';|
 |All testcases linked to a particular requirement|STRUCT_WORKITEM_LINKEDWORKITEMS link WHERE link.FK_URI_P_WORKITEM = q.C_URI|
+
+## Polarion tables subset
+
+
+## Polarion database model
+[[https://bettersoftwarecode.files.wordpress.com/2020/06/image-30.png]]
+
+
 </details>
 
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
@@ -122,19 +131,13 @@ SQL can be used wherever Lucene can be used:
 |Additional functions|
 |Ease of use|Simple and guided|Complex and unguided|
 |
-
-
-
 - In velocity scripting for example, assume we have #set($sqlQuery = SELECT * from WORKITEM where WORKITEM.C_TYPE='requirement')
   - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/alm/tracker/[ITrackerService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/alm/tracker/ITrackerService.html#queryWorkItems(java.lang.String,java.lang.String).html#queryWorkItems(java.lang.String,java.lang.String)">queryWorkitems</a>("type:requirement AND **SQL:**($sqlQuery","id")
   - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/[IDataService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/IDataService.html#sqlSearch(java.lang.String)).html#sqlSearch(java.lang.String)">sqlSearch</a>($sqlQuery)
   - <a href="https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/[IDataService](https://testdrive.polarion.com/polarion/sdk/doc/javadoc/com/polarion/platform/persistence/IDataService.html#searchInstances(java.lang.String,java.lang.String,java.lang.String)).html#searchInstances(java.lang.String,java.lang.String,java.lang.String)">searchInstances</a>("Workitems", SQL:($sqlQuery),"id")
 
 (Note: Be aware of scope issue which means SQL is applied to whole database instead of current project only (Security applies though) so project refinement is necessary)
-  
-
-*  Postgress database, the Polarion index database  
-    psql -U polarion -p 5433. 
+ 
 </details>
 <img  width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
