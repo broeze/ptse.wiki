@@ -182,7 +182,7 @@ SQL Syntax
 |----|----|----|----|----|
 |Disjunction|<img width=100  src="https://upload.wikimedia.org/wikipedia/commons/3/30/Venn0111.svg"/>|A $\vee$ B|A OR B| WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress'|
 |Conjunction|<img width=100  src="https://upload.wikimedia.org/wikipedia/commons/9/99/Venn0001.svg"/>|A $\wedge$ B|A AND B|WORKITEM.C_TYPE= 'requirement' AND<BR> WORKITEM.C_STATUS = 'progress' |
-|Negation|<img width=100 src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Aminb.png"/>|$\neg$|A AND NOT B |WORKITEM.C_TYPE= 'requirement' AND <BR>WORKITEM.C_STATUS = 'progress'  |
+|Negation|<img width=100 src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Aminb.png"/>|$\neg$|A AND NOT B |WORKITEM.C_TYPE= 'requirement' AND <BR>NOT WORKITEM.C_STATUS = 'progress'  |
 
 Note: 
 - Polarion traker is based on conjunction (AND). 
