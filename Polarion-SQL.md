@@ -61,8 +61,8 @@ codes-->countries
    WHERE \<conditions\>  
    
 ## Sample Queries
-|need|query|
-|----|----|
+|level|need|SQL|
+|----|----|----|
 |Filter on columns|All continemts in countries|SELECT continent FROM countries|
 |Filter on special  olumn value|All countries in Europe|SELCT country <br/> FROM countries <br/>WHERE continent = 'Europe'|
 |Combine tables|All codes from Europe|SELECT code<br/> FROM countries, codes <br/> WHERE  countries.country =  codes.country|
@@ -84,6 +84,11 @@ codes-->countries
 
 
 ## Apply basic SQL queries to Polarion
+
+SQL Syntax  
+   SELECT \<clause\>  
+   FROM \<tables\>  
+
 ### One table
  |function|Query|
  |----|----|
@@ -142,10 +147,7 @@ SQL can be used wherever Lucene can be used:
 <img  width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # 4. Advanced SQL functions
- <details markdown='1'><summary>SQL has an extended set of functions for making sopnisticated queries</summary>
-## (P)SQL functions
-
-
+ <details markdown='1'><summary>SQL has an extended set of functions for making sophisticated queries</summary>
 
 ## Frequently used functions
  |function|Meaning|example|
@@ -154,8 +156,14 @@ SQL can be used wherever Lucene can be used:
  |IN|value in a set|SELECT * FROM countries WHERE continent IN ('Europe', 'Asia');|
 |LIKE|expression|SELECT continent FROM countries WHERE continent LIKE '%America%';|
 |DISTINCT|Unique values|SELECT distinct(continent) FROM countries WHERE continent LIKE '%America%';|
-  
-[https://www.postgresql.org/docs/current/functions.html](Postgress functions)
+
+**Polarion SQL example**: 
+- SELECT * FROM WORKITEM WHERE description LIKE '%shall%'
+- SELECT * FROM WORKITEM WHERE C_STATUS IN ('open', 'draft')
+
+**LIVE DEMO**
+
+Postgress SQL documentation see: [[https://www.postgresql.org/docs/current/functions.html]]
 
 </details>
 
@@ -163,7 +171,7 @@ SQL can be used wherever Lucene can be used:
 <details markdown='1'><summary>Mathematic logic rulesapply to sophisticated comditions</summary>
 
 ## Applicable to SQL conditions
-SQL Syntax
+SQL Syntax  
    SELECT \<clause\>  
    FROM \<tables\>  
    WHERE **\<conditions\>**
@@ -176,22 +184,35 @@ SQL Syntax
 |Conjunction|<img width=100  src="https://upload.wikimedia.org/wikipedia/commons/9/99/Venn0001.svg"/>|A $\wedge$ B|A AND B|WORKITEM.C_TYPE= 'requirement' AND<BR> WORKITEM.C_STATUS = 'progress' |
 |Negation|<img width=100 src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Aminb.png"/>|$\neg$|A AND NOT B |WORKITEM.C_TYPE= 'requirement' AND <BR>WORKITEM.C_STATUS = 'progress'  |
 
+Note: 
+- Polarion traker is based on conjunction (AND). 
+- Use parenthesis to group logical conditions
 
+**LIVE Demo** 
+|Conjunction|inversed|
+|----|----|
+|WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress' | NOT (WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress')|
+|WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress' | NOT WORKITEM.C_STATUS = 'open' AND <BR>NOT WORKITEM.C_STATUS = 'progress'|
 </details>
 
 # 6. Combining Lucent and SQL Queries
 <details markdown='1'><summary>Mathematic logic rulesapply to sopnisticated comditions</summary>
-</details>
- 
 
+## Combine with Lucent statement
+
+## Combine SQL statements
+
+</details>
 
 # Conclusions
 <details markdown='1'><summary>Take away and next webinar</summary>
-- Powerfull and fast way for sophicated queries
-- Drawback No debug options and weak sytax error messages in Polarion
-- Future options for AI 
+- Powerfull and fast way for sophisticated queries
+- Not just query workitems
+- Note: No debug options and weak sytax error messages in Polarion
+- options for AI 
 
 ## Next PTSE webinar candidates:
+- Polarion SQL advanced
 - Specification of Polarion project configurations with UML
 - Query Polarion with Python pandas, Rest API based
 </details>
