@@ -1,4 +1,4 @@
-<img width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # Introduction
 <details markdown='1'>
@@ -23,7 +23,7 @@ Organised by Professional in Tools for Systems Engineering (PTSE)
 - SQL update commands, i.e. CREATE/UPDATE/DROP, are beyond the scope of this webinar.
  </details>
  
-<img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img style="float:right;" width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
   
 # 1. SQL basics
 <details markdown='1'>
@@ -70,7 +70,7 @@ codes-->countries
 **Live DEMO**
 </details>
 
-<img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img style="float:right;" width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # 2. Intro SQL in Polarion
 <details markdown='1'><summary>In Polarion the basic query technology is Lucent but can be extendedor replaced by SQL queries. </summary>
@@ -115,7 +115,7 @@ SQL Syntax
 
 </details>
 
-<img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img style="float:right;" width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # 3. Where can SQL be used in Polarion
 <details markdown='1'><summary>SQL can be used to advance querying in several Polarion functions</summary>
@@ -144,7 +144,7 @@ SQL can be used wherever Lucene can be used:
 (Note: Be aware of scope issue which means SQL is applied to whole database instead of current project only (Security applies though) so project refinement is necessary)
  
 </details>
-<img  width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img  width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # 4. Advanced SQL functions
  <details markdown='1'><summary>SQL has an extended set of functions for making sophisticated queries</summary>
@@ -168,7 +168,7 @@ Postgress SQL documentation see: [[https://www.postgresql.org/docs/current/funct
 
 </details>
 
-<img width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # 5. Applying math logic
 <details markdown='1'><summary>Mathematic logic rulesapply to sophisticated comditions</summary>
