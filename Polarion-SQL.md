@@ -198,7 +198,7 @@ Note:
 |WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress' | NOT WORKITEM.C_STATUS = 'open' AND <BR>NOT WORKITEM.C_STATUS = 'progress'|
 </details>
 
-<img width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # 6. Combining Lucent and SQL Queries
 <details markdown='1'><summary>Mathematic logic rulesapply to sopnisticated comditions</summary>
@@ -209,7 +209,7 @@ Note:
 
 </details>
 
-<img width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+<img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # Conclusions
 <details markdown='1'><summary>Take away and next webinar</summary>
