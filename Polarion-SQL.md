@@ -213,7 +213,6 @@ Note:
 
 # Conclusions
 <details markdown='1'><summary>Take away and next webinar</summary>
-
 - Powerfull and fast way for sophisticated queries
 - Not just query workitems
 - Note: No debug options and weak sytax error messages in Polarion
@@ -224,6 +223,7 @@ Note:
 - Specification of Polarion project configurations with UML
 - Query Polarion with Python pandas, Rest API based
 
-Contact: broeze@ptse.nl
+This webinar can be found hier: https://github.com/broeze/ptse/wiki/Polarion-SQL  
+For questions or inquiries: broeze@ptse.nl
 </details>
 
