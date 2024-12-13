@@ -150,6 +150,7 @@ SQL can be used wherever Lucene can be used:
  <details markdown='1'><summary>SQL has an extended set of functions for making sophisticated queries</summary>
 
 ## Frequently used functions
+
  |function|Meaning|example|
  |----|----|----|
  |COUNT|number of|SELECT COUNT(*) FROM countries;|
@@ -206,6 +207,7 @@ Note:
 
 # Conclusions
 <details markdown='1'><summary>Take away and next webinar</summary>
+
 - Powerfull and fast way for sophisticated queries
 - Not just query workitems
 - Note: No debug options and weak sytax error messages in Polarion
