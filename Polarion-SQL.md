@@ -217,5 +217,7 @@ Note:
 - Polarion SQL advanced
 - Specification of Polarion project configurations with UML
 - Query Polarion with Python pandas, Rest API based
+
+Contact: broeze@ptse.nl
 </details>
 
