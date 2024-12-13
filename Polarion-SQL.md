@@ -67,7 +67,7 @@ codes-->countries
 |Filter on special  olumn value|All countries in Europe|SELCT country <br/> FROM countries <br/>WHERE continent = 'Europe'|
 |Combine tables|All codes from Europe|SELECT code<br/> FROM countries, codes <br/> WHERE  countries.country =  codes.country|
 
-## Live DEMO
+**Live DEMO**
 </details>
 
 <img style="float:right;" width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
@@ -91,7 +91,7 @@ codes-->countries
 |All workitem identifiers|SELECT C_ID FROM workitem;|
 |All workitem information |SELECT * FROM workitem;|
 
-** DEMO **
+**Live DEMO**
 *  Postgress database, the Polarion index database  
     psql -U polarion -p 5433.
 
