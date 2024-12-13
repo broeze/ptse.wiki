@@ -168,6 +168,8 @@ Postgress SQL documentation see: [[https://www.postgresql.org/docs/current/funct
 
 </details>
 
+<img width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+
 # 5. Applying math logic
 <details markdown='1'><summary>Mathematic logic rulesapply to sophisticated comditions</summary>
 
@@ -196,6 +198,8 @@ Note:
 |WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress' | NOT WORKITEM.C_STATUS = 'open' AND <BR>NOT WORKITEM.C_STATUS = 'progress'|
 </details>
 
+<img width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
+
 # 6. Combining Lucent and SQL Queries
 <details markdown='1'><summary>Mathematic logic rulesapply to sopnisticated comditions</summary>
 
@@ -204,6 +208,8 @@ Note:
 ## Combine SQL statements
 
 </details>
+
+<img width=90 src="https://www.ptse.nl/ptse-logo.png" align="right">
 
 # Conclusions
 <details markdown='1'><summary>Take away and next webinar</summary>
