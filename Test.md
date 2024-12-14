@@ -1,5 +1,4 @@
-<body>
-  <pre class="mermaid">
+```mermaid
     classDiagram
     Animal <|-- Duck
     Animal <|-- Fish
@@ -33,7 +32,5 @@
     const config = {
       startOnLoad: true,
       securityLevel: 'loose',
-    };
-    mermaid.initialize(config);
-  </script>
-</body>
+    }
+```
