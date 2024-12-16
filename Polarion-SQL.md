@@ -37,7 +37,7 @@ Organised by Professional in Tools for Systems Engineering (PTSE)
 A relational database consists of interrelated tables,
 
 ## Example database
-```mermaid
+ ```mermaid
  classDiagram
  class countries {
  continent
@@ -104,23 +104,22 @@ SQL Syntax
  |----|----|
 |All workitem of a certain type|SELECT workitem.c_id FROM workitem, project WHERE workitem.C_TYPE = 'testcase';|
 
-# A Polarion tables subset
-```mermaid
- classDiagram
- class countries {
- continent
-country
-}
- class codes {
- code
-country
-}
-codes-->countries
-```
+ 
 
+## A Polarion tables subset
 ```mermaid
 classDiagram
-
+direction RL
+class project { 
+   C_PK  
+   C_ID 
+}  
+class module {  
+  C_PK  
+  C_ID  
+  FK_PROJECT  
+  C_TITLE  
+}
 class workitem {  
   C_PK  
   C_ID  
@@ -136,18 +135,17 @@ class struct_linked_workitems {
  FK_P_WORKITEM
  FK_URI_P_WORKITEM 
  C_ROLE 
- FK_WORKITEM
+ F FK_WORKITEM
  FK_URI_WORKITEM
  C_REVISION
  C_SUSPECT
 }
- module --> project
- workitem --> project
- cf_workitem --> workitem
- workitem --> module
-struct_linked_workitems --> workitem
-workitem --> struct_linked_workitems 
-
+ module-->project
+ workitem-->project
+ cf_workitem-->workitem
+ workitem-->module
+  struct_linked_workitems --> workitem
+  workitem --> struct_linked_workitems 
 ```
 ### Polarion Relational database implementation:
 - Tables refer to other tables with foreign (FK) key fields pointing to the master table primary key;
@@ -165,66 +163,7 @@ workitem --> struct_linked_workitems
 
 [[https://bettersoftwarecode.files.wordpress.com/2020/06/image-30.png]]
 
-## Test management subset example
-```mermaid
-classDiagram
-direction LR
-  class struct_testrun_records {
-  fk_p_testrun: bigint
-  fk_uri_p_testrun: bigint
-  c_custom_fields: jsonb
-  fk_testcase: bigint
-  fk_uri_testcase: bigint
-  c_testcaserevision: text
-  fk_defect: bigint
-  fk_uri_defect: bigint
-  c_result: text
-  fk_executedby: bigint
-  fk_uri_executedby: bigint
-  c_executed: timestamp without time zone
-  c_duration: real
-  c_comment: text
-  c_teststepresults: jsonb
-  c_testparameters: jsonb
-  c_iteration: integer
-  c_signed: boolean
-  }
 
-  class testrun {
-  c_pk: bigint
-  c_uri: bigint
-  c_rev: bigint
-  c_deleted: boolean
-  fk_author: bigint
-  fk_uri_author: bigint
-  c_created: timestamp without time zone
-  fk_document: bigint
-  fk_uri_document: bigint
-  c_finishedon: timestamp without time zone
-  c_groupid: text
-  c_homepagecontent: text
-  c_id: text
-  c_idprefix: text
-  c_istemplate: boolean
-  c_keepinhistory: boolean
-  c_location: text
-  fk_project: bigint
-  fk_uri_project: bigint
-  c_query: text
-  c_selecttestcasesby: text
-  c_status: text
-  fk_summarydefect: bigint
-  fk_uri_summarydefect: bigint
-  fk_template: bigint
-  fk_uri_template: bigint
-  c_title: text
-  c_type: text
-  c_updated: timestamp without time zone
-  c_usereportfromtemplate: boolean
-  }
-testrun <-- struct_testrun_records  
-testrun-->workitem : testcase
-```
 </details>
 
 <img style="float:right;" width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
