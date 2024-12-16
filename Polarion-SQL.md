@@ -37,7 +37,7 @@ Organised by Professional in Tools for Systems Engineering (PTSE)
 A relational database consists of interrelated tables,
 
 ## Example database
- ```mermaid
+```mermaid
  classDiagram
  class countries {
  continent
@@ -104,23 +104,23 @@ SQL Syntax
  |----|----|
 |All workitem of a certain type|SELECT workitem.c_id FROM workitem, project WHERE workitem.C_TYPE = 'testcase';|
 
- 
+# A Polarion tables subset
+```mermaid
+ classDiagram
+ class countries {
+ continent
+country
+}
+ class codes {
+ code
+country
+}
+codes-->countries
+```
 
-## A Polarion tables subset
 ```mermaid
 classDiagram
-direction RL
-class project { 
-   C_PK  
-   C_ID 
-}  
-class module {  
-  C_PK  
-  C_ID  
-  FK_PROJECT  
-  C_MODULELOCATION
-   C_MODULENAME  
-}
+
 class workitem {  
   C_PK  
   C_ID  
@@ -136,17 +136,18 @@ class struct_linked_workitems {
  FK_P_WORKITEM
  FK_URI_P_WORKITEM 
  C_ROLE 
- F FK_WORKITEM
+ FK_WORKITEM
  FK_URI_WORKITEM
  C_REVISION
  C_SUSPECT
 }
- module-->project
- workitem-->project
- cf_workitem-->workitem
- workitem-->module
-  struct_linked_workitems --> workitem
-  workitem --> struct_linked_workitems 
+ module --> project
+ workitem --> project
+ cf_workitem --> workitem
+ workitem --> module
+struct_linked_workitems --> workitem
+workitem --> struct_linked_workitems 
+
 ```
 ### Polarion Relational database implementation:
 - Tables refer to other tables with foreign (FK) key fields pointing to the master table primary key;
@@ -167,6 +168,7 @@ class struct_linked_workitems {
 ## Test management subset example
 ```mermaid
 classDiagram
+direction LR
   class struct_testrun_records {
   fk_p_testrun: bigint
   fk_uri_p_testrun: bigint
@@ -220,7 +222,7 @@ classDiagram
   c_updated: timestamp without time zone
   c_usereportfromtemplate: boolean
   }
-struct_testrun_records --> testrun
+testrun <-- struct_testrun_records  
 testrun-->workitem : testcase
 ```
 </details>
