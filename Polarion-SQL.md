@@ -100,14 +100,52 @@ SQL Syntax
 *  Postgress database, the Polarion index database  
     psql -U polarion -p 5433.
 
-### multiple tables
+### SQL Syntax Advanced
+   SELECT \<clause\>  
+   FROM \<tables\>  
+   WHERE \<conditions\> 
+
+### conditioned
+ |function|Query|
+ |----|----|
+|All workitem of a certain type|SELECT workitem.c_id FROM workitem, project WHERE workitem.C_TYPE = 'testcase';|
+
+### combining tables
  |function|Query|
  |----|----|
 |All workitem identifiers in a particular project|SELECT workitem.c_id FROM workitem, project WHERE workitem.FK_PROJECT = project.C_PK AND  project.C_ID = 'elibrary';|
-|All testcases linked to a particular requirement|STRUCT_WORKITEM_LINKEDWORKITEMS link WHERE link.FK_URI_P_WORKITEM = q.C_URI|
+|All testcases linked to a particular requirement|STRUCT_WORKITEM_LINKEDWORKITEMS link WHERE link.FK_URI_P_WORKITEM = q.C_URI;|
 
 ## Polarion tables subset
-
+```mermaid
+classDiagram
+direction RL
+class project { 
+   C_PK  
+   C_ID 
+}  
+class module {  
+  C_PK  
+  C_ID  
+  FK_PROJECT  
+  C_TITLE  
+}
+class workitem {  
+  C_PK  
+  C_ID  
+  FK_PROJECT 
+  FK_MODULE
+}   
+class cf_workitem {
+  C_NAME
+  C_STRING_VALUE  
+  FK_WORKITEM
+}
+ module-->project
+ workitem-->project
+ cf_workitem-->workitem
+ workitem-->module
+```
 
 ## Polarion database model
 <a href="https://testdrive.polarion.com/polarion/sdk/index.html" target="_blank">SDK documentation</a>
