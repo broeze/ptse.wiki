@@ -1,13 +1,4 @@
 <img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
-# Module Definitions
-<details markdown='1'>
-<summary>Module type definitions</summary>
-
-```mermaid
-classDiagram
-```
-</details>
-<img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
 # Enumerations
 <details markdown='1'>
 <summary>Enumeration definitions</summary>
@@ -152,6 +143,27 @@ class ```workitem_type``` {
 ```issue```
 ```changerequest```
 ```release```
+}
+```
+</details>
+<img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
+# Module Definitions
+<details markdown='1'>
+<summary>Module type definitions</summary>
+
+```mermaid
+classDiagram
+class ```Product Specification``` {
+<<Module-type>>
+Version
+}
+class ```Test Specification``` {
+<<Module-type>>
+Version
+}
+class ```Generic``` {
+<<Module-type>>
+Version
 }
 ```
 </details>
