@@ -154,17 +154,20 @@ class ```workitem_type``` {
 ```mermaid
 classDiagram
 class ```Product Specification``` {
-<<Module-type>>
+id
 Version
 }
+```Module``` <|-- ```Product Specification```
 class ```Test Specification``` {
-<<Module-type>>
+id
 Version
 }
+```Module``` <|-- ```Test Specification```
 class ```Generic``` {
-<<Module-type>>
+id
 Version
 }
+```Module``` <|-- ```Generic```
 ```
 </details>
 <img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
@@ -174,43 +177,47 @@ Version
 
 ```mermaid
 classDiagram
-class ```WorkItem``` {
-<<WorkItem-type>>
-}
 class ```User Story``` {
-<<WorkItem-type>>
+id
 Estimate in Story Points
 }
+```WorkItem``` <|-- ```User Story```
 class ```Requirement``` {
-<<WorkItem-type>>
+id
 Target Version
 Requirement Type
 }
+```WorkItem``` <|-- ```Requirement```
 class ```Epic``` {
-<<WorkItem-type>>
+id
 Epic Estimate
 Target Version
 Child Story Points
 }
+```WorkItem``` <|-- ```Epic```
 class ```Task``` {
-<<WorkItem-type>>
+id
 }
+```WorkItem``` <|-- ```Task```
 class ```Test Case``` {
-<<WorkItem-type>>
+id
 Test Type
 Test Case ID
 Test Steps
 }
+```WorkItem``` <|-- ```Test Case```
 class ```Issue``` {
-<<WorkItem-type>>
+id
 Occurred in Version
 Target Version
 }
+```WorkItem``` <|-- ```Issue```
 class ```Change Request``` {
-<<WorkItem-type>>
+id
 }
+```WorkItem``` <|-- ```Change Request```
 class ```Release``` {
-<<WorkItem-type>>
+id
 Release Plan
 Build ID
 Public Launch
@@ -222,6 +229,7 @@ QA Assessment
 Release Test Evidence
 Build
 }
+```WorkItem``` <|-- ```Release```
 ```
 </details>
 <img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
@@ -234,7 +242,6 @@ classDiagram
 ```User Story``` --> ```Requirement``` : ```implements```
 ```Task``` --> ```User Story``` : ```implements```
 ```Issue``` --> ```User Story``` : ```implements```
-```User Story``` --> ```WorkItem``` : ```depends_on```
 ```User Story``` --> ```User Story``` : ```depends_on```
 ```User Story``` --> ```Requirement``` : ```depends_on```
 ```User Story``` --> ```Epic``` : ```depends_on```
@@ -249,7 +256,6 @@ classDiagram
 ```Issue``` --> ```Issue``` : ```depends_on```
 ```Change Request``` --> ```User Story``` : ```depends_on```
 ```Change Request``` --> ```Change Request``` : ```depends_on```
-```WorkItem``` --> ```WorkItem``` : ```duplicates```
 ```User Story``` --> ```User Story``` : ```duplicates```
 ```Requirement``` --> ```Requirement``` : ```duplicates```
 ```Epic``` --> ```Epic``` : ```duplicates```
