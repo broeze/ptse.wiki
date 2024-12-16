@@ -7,6 +7,10 @@
 ## Welcome 
 Organised by Professional in Tools for Systems Engineering (PTSE) 
   - owner Henk Broeze (INCOSE ESEP & OMG UML/SysML certified) 
+  - provides specialized systems engineering tool services:
+    - Requirements Management (Polarion/DOORS) tools;
+    - UML tools.
+  - directly or via business partners like Mithun Training
   - broeze@ptse.nl
 
 ## Objective of this webinar:  
@@ -30,16 +34,7 @@ Organised by Professional in Tools for Systems Engineering (PTSE)
 <summary>Introduction to the Standardized Query and data manipulation Language for Relational databases.</summary>
 
 ## Relational database
-A relational database consists of interrelated tables: 
-- Tables refer to other tables with foreign (FK) key fields pointing to the master table primary key. 
-- In Polarion the primary key (column) is in general the C_ID column. 
-- Foreign key columns are prefixed by FK_ and in general a format of: FK_<referenced table>. 
-
-## Database systems
-Well known database systems include:
-- Oracle
-- **Posgress**
-- MS SQL Server
+A relational database consists of interrelated tables,
 
 ## Example database
  ```mermaid
@@ -109,13 +104,9 @@ SQL Syntax
  |----|----|
 |All workitem of a certain type|SELECT workitem.c_id FROM workitem, project WHERE workitem.C_TYPE = 'testcase';|
 
-### combining tables
- |function|Query|
- |----|----|
-|All workitem identifiers in a particular project|SELECT workitem.c_id FROM workitem, project WHERE workitem.FK_PROJECT = project.C_PK AND  project.C_ID = 'elibrary';|
-|All testcases linked to a particular requirement|STRUCT_WORKITEM_LINKEDWORKITEMS link WHERE link.FK_URI_P_WORKITEM = q.C_URI;|
+ 
 
-## Polarion tables subset
+## A Polarion tables subset
 ```mermaid
 classDiagram
 direction RL
@@ -156,8 +147,18 @@ class struct_linked_workitems {
   struct_linked_workitems --> workitem
   workitem --> struct_linked_workitems 
 ```
+### Polarion Relational database implementation:
+- Tables refer to other tables with foreign (FK) key fields pointing to the master table primary key;
+- In Polarion the primary key (column) is the C_PK column, if there is any;
+- Foreign key columns are prefixed by FK_ and in general a format of: FK_<referenced table>.
 
-## Polarion database model
+### combining tables
+ |function|Query|
+ |----|----|
+|All workitem identifiers in a particular project|SELECT workitem.c_id FROM workitem, project WHERE workitem.FK_PROJECT = project.C_PK AND  project.C_ID = 'elibrary';|
+|All testcases linked to a particular requirement|STRUCT_WORKITEM_LINKEDWORKITEMS link WHERE link.FK_URI_P_WORKITEM = q.C_URI;|
+
+## Polarion full database model
 <a href="https://testdrive.polarion.com/polarion/sdk/index.html" target="_blank">SDK documentation</a>
 
 [[https://bettersoftwarecode.files.wordpress.com/2020/06/image-30.png]]
@@ -246,17 +247,6 @@ Note:
 |----|----|
 |WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress' | NOT (WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress')|
 |WORKITEM.C_STATUS = 'open' OR <BR>WORKITEM.C_STATUS = 'progress' | NOT WORKITEM.C_STATUS = 'open' AND <BR>NOT WORKITEM.C_STATUS = 'progress'|
-</details>
-
-<img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
-
-# 6. Combining Lucent and SQL Queries
-<details markdown='1'><summary>Mathematic logic rulesapply to sopnisticated comditions</summary>
-
-## Combine with Lucent statement
-
-## Combine SQL statements
-
 </details>
 
 <img width=80 src="https://www.ptse.nl/ptse-logo.png" align="right">
