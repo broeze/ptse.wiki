@@ -63,9 +63,9 @@ codes-->countries
 ## Sample Queries
 |level|need|SQL|
 |----|----|----|
-|Filter on columns|All continemts in countries|SELECT continent FROM countries|
-|Filter on special  olumn value|All countries in Europe|SELCT country <br/> FROM countries <br/>WHERE continent = 'Europe'|
-|Combine tables|All codes from Europe|SELECT code<br/> FROM countries, codes <br/> WHERE  countries.country =  codes.country|
+|Filter on columns|All continemts in countries|SELECT continent FROM countries;|
+|Filter on special  olumn value|All countries in Europe|SELCT country <br/> FROM countries <br/>WHERE continent = 'Europe';|
+|Combine tables|All codes from Europe|SELECT code<br/> FROM countries, codes <br/> WHERE  countries.country =  codes.country;|
 
 **Live DEMO**
 </details>
@@ -110,6 +110,8 @@ SQL Syntax
 
 
 ## Polarion database model
+<a href="https://testdrive.polarion.com/polarion/sdk/index.html" target="_blank">SDK documentation</a>
+
 [[https://bettersoftwarecode.files.wordpress.com/2020/06/image-30.png]]
 
 
