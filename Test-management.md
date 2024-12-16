@@ -1,5 +1,6 @@
   ```mermaid
 classDiagram
+direction LR
 class struct_testrun_records {
   fk_p_testrun: bigint
   fk_uri_p_testrun: bigint
@@ -53,4 +54,10 @@ class struct_testrun_records {
   c_updated: timestamp without time zone
   c_usereportfromtemplate: boolean
   }
+testcase --> testrun
+testcase --|> workitem
+testrun <-- struct_testrun_records
+
+
+
 ```
