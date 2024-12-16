@@ -119,7 +119,7 @@ class module {
   C_ID  
   FK_PROJECT  
   C_MODULELOCATION
-   C_MODULELOCATION  
+   C_MODULENAME  
 }
 class workitem {  
   C_PK  
