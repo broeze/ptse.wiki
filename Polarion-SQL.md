@@ -82,7 +82,6 @@ codes-->countries
 
 <img src="https://wiki.postgresql.org/images/3/30/PostgreSQL_logo.3colors.120x120.png">Postgress database</img>
 
-
 ## Apply basic SQL queries to Polarion
 
 SQL Syntax  
@@ -141,10 +140,21 @@ class cf_workitem {
   C_STRING_VALUE  
   FK_WORKITEM
 }
+class struct_linked_workitems {
+ FK_P_WORKITEM
+ FK_URI_P_WORKITEM 
+ C_ROLE 
+ F FK_WORKITEM
+ FK_URI_WORKITEM
+ C_REVISION
+ C_SUSPECT
+}
  module-->project
  workitem-->project
  cf_workitem-->workitem
  workitem-->module
+  struct_linked_workitems --> workitem
+  workitem --> struct_linked_workitems 
 ```
 
 ## Polarion database model
@@ -199,7 +209,7 @@ SQL can be used wherever Lucene can be used:
 |DISTINCT|Unique values|SELECT distinct(continent) FROM countries WHERE continent LIKE '%America%';|
 
 **Polarion SQL example**: 
-- SELECT * FROM WORKITEM WHERE description LIKE '%shall%'
+- SELECT * <BR/>  FROM WORKITEM WHERE description LIKE '%shall%'
 - SELECT * FROM WORKITEM WHERE C_STATUS IN ('open', 'draft')
 
 **LIVE DEMO**
