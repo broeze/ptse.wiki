@@ -151,4 +151,18 @@ init()
 tk.mainloop()
 ```
 
+REST code
+```python
+def getRestProject(polarionUrl, accesstoken, projectId):
+    return(getWithoutBody('/projects/' + projectId ))
+
+def createRest(polType,attrs):
+    createWIDataBody = {'data': [{
+          'type' : polType,
+          'attributes': attrs
+              }]}
+
+    response = (postWithBody('/projects/' + projectId + '/' + polType ,createWIDataBody))
+    return (response.json().get('data')[0].get('id'))
+```
 
