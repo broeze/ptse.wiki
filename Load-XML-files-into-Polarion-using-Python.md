@@ -153,6 +153,18 @@ tk.mainloop()
 
 REST code
 ```python
+def getWithoutBody(url):
+    return requests.get(serverEntry.get() + url, headers={'Content-Type': 'application/json','Authorization': 'Bearer ' + accesstoken},verify = False)
+
+def postWithBody(url,bodyJson):
+    bodyStr = json.dumps(bodyJson)
+    return requests.post(serverEntry.get() + url,data=bodyStr, headers={'Content-Type': 'application/json','Authorization': 'Bearer ' + accesstoken},verify = False)
+
+def patchWithBody(url,bodyJson):
+    bodyStr = json.dumps(bodyJson)
+    return requests.patch(serverEntry.get() + url,data=bodyStr, headers={'Content-Type': 'application/json','Authorization': 'Bearer ' + accesstoken},verify = False)
+
+
 def getRestProject(polarionUrl, accesstoken, projectId):
     return(getWithoutBody('/projects/' + projectId ))
 
