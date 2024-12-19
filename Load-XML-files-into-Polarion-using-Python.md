@@ -7,6 +7,7 @@ Make sure the following python code can be run which require the following to be
 - json
 - pandas
 - tk
+- elementtree
 ```python
 import requests
 import json
