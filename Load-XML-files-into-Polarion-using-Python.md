@@ -25,6 +25,7 @@ import os.path
 ```
 
 # Initial Graphical User Interface
+The following code provides a user interface to select the xml file to import:
 ```python
 import requests
 import json
