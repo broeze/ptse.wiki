@@ -26,23 +26,6 @@ import os.path
 
 # Initial Graphical User Interface
 ```python
-#############
-# Unit import
-# - imports workitems
-# - stores in document
-# - create 1 TestRun
-# Parse Gherkin Unit XML files
-# Author Henk Broeze, Mithun
-# Version 19
-# - Create
-# - Check for existence of (and create) testcases and test Features
-#-  One testFeature per test-suite from Prefix downwards to Parameterized method level
-# - Test case per test-case
-# - Create one TestRun for  the file
-# - Make all testcases part of the TestRun
-# 
-# - 
-#############
 import requests
 import json
 import pandas as pd
