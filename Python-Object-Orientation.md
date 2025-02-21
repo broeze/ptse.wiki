@@ -41,13 +41,15 @@ This class has:
 - 1 calculate function age()
 
 ```python
+from datetime import datetime
+
 class Person(object):
     def __init__(self, pid, year):
         self.id = pid
         self.__birthYear = year
 
     def age(self):
-        return self.age - datetime.now().year
+        return  datetime.now().year - self.__birthYear
 
     def setBirthYear(self, year):
         self.__birthYear = year
