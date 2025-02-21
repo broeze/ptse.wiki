@@ -37,7 +37,8 @@ haagse hogeschool
 This class has:
 - an init function which requires 2 parameters: pid and year
 - 2 attributes, id and birthYear, of which the latter is private only
-- 1 setter functoin: setBirthYear
+- 1 setter function: setBirthYear(..)
+- 1 calculate function age()
 
 ```python
 class Person(object):
