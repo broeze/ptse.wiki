@@ -26,7 +26,7 @@ This means we can
 ```python
 >>> school1 = School()
 >>> school1.name = 'haagse hogeschool'
->>> print(school.name)
+>>> print(school1.name)
 haagse hogeschool
 ```
 
@@ -46,7 +46,7 @@ class Person(object):
         self.__birthYear = year
 
     def age(self):
-        return self.age
+        return self.age - datetime.now().year
 
     def setBirthYear(self, year):
         self.__birthYear = year
