@@ -21,5 +21,8 @@ class School(object):
 
 ```
 This means we can create instances of 
-
+```python
+>>> school1 = School()
+>>> school1.name = 'haagse hogeschool'
+```
 
