@@ -81,3 +81,15 @@ AttributeError: 'Person' object has no attribute '__birthYear'. Did you mean: 's
 >>> p.age()
 10
 ```
+
+# Inheritance
+Class inheritance is the concept of parent and child classes in which instances of a child class inherit the characteristics of its parent class.
+
+Assume we have the following model:
+
+![image](https://github.com/user-attachments/assets/40529568-d1b9-48c9-974f-05b71ed1a3c5)
+
+In this model:
+- Student is a subclass (child) of Person which means it inherits all characteristics of Person
+
+
