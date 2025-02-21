@@ -108,8 +108,8 @@ class Person(object):
         self.__birthYear = year
 
 class Student(Person):
-    def __init__(self, pid, year):
-        self.school = None
+    def __init__(self, pid, year, pschool):
+        self.school = pschool
         super().__init__(pid,year)
         self.school = ""
 ```
