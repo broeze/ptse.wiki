@@ -9,14 +9,8 @@ Assume we have a Class defined:
 
 ```python
 class School(object):
-    # ˅
-    
-    # ˄
-
     def __init__(self):
-
         self.name = None
-
         self.place = None
 
 ```
@@ -24,5 +18,7 @@ This means we can create instances of
 ```python
 >>> school1 = School()
 >>> school1.name = 'haagse hogeschool'
+>>> print(school.name)
+haagse hogeschool
 ```
 
