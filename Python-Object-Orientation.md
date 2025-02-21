@@ -1,5 +1,9 @@
 # Introduction
 This is a tutorial on the basics of Object Oriented programming in Python.
+Key concepts of object oriented programming is:
+- classes define types of instances
+- attributes are class variables
+
 It is a sequence of combinations of a small model and corresponding code.
 
 # One class
@@ -39,6 +43,8 @@ This class has:
 - 2 attributes, id and birthYear, of which the latter is private only
 - 1 setter function: setBirthYear(..)
 - 1 calculate function age()
+
+Private attributes an only be used in functions which are part of the class. They more or less used to define the state of an instance
 
 ```python
 from datetime import datetime
