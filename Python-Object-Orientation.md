@@ -1,0 +1,9 @@
+# Introduction
+This is a tutorial on the basics of Object Oriented programming in Python.
+It is a sequence of combinations of a small model and corresponding code.
+
+# One class
+Assume we have a Class defined:
+![image](https://github.com/user-attachments/assets/498f7401-c400-4094-a86c-08a33ac4f475)
+
+
