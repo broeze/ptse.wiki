@@ -129,4 +129,19 @@ AttributeError: 'Student' object has no attribute '_Person__birthYear'
 Why is this causing a problem?
 Instances only inherit the parent class methods and attributes, not instance attributes. You should not confuse the two. Python is therefore not a true OO language
 
+Storing instances as other instance values:
+```
+>>> s = School()
+>>> s.name = 'haags'
+>>> s.place = 'delft'
+>>> stud = Student(1234,2005,s)
+>>> stud.s
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: 'Student' object has no attribute 's'
+>>> stud.school
+<school.School object at 0x000001FF58ACE150>
+>>> stud.school.name
+'haags'
+```
 
