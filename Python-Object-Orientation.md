@@ -114,4 +114,19 @@ class Student(Person):
         self.school = ""
 ```
 
+```python
+>>> juul = Student(1234,2005)
+>>> emi = Student(5678,2003)
+>>> juul.age()
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "C:\Users\HenkBroeze\stack\git\projects\PythonOO\person.py", line 18, in age
+    return  datetime.now().year - self.__birthYear
+                                  ^^^^^^^^^^^^^^^^
+AttributeError: 'Student' object has no attribute '_Person__birthYear'
+```
+
+Why is this causing a problem?
+Instances only inherit the parent class methods and attributes, not instance attributes. You should not confuse the two. Python is therefore not a true OO language
+
 
