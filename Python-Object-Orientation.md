@@ -87,7 +87,7 @@ Class inheritance is the concept of parent and child classes in which instances 
 
 Assume we have the following model:
 
-![image](https://github.com/user-attachments/assets/40529568-d1b9-48c9-974f-05b71ed1a3c5)
+![image](https://github.com/user-attachments/assets/b90062ae-a852-4af6-92bb-9fbc9554b88c)
 
 In this model:
 - Student is a subclass (child) of Person which means it inherits all characteristics of Person
