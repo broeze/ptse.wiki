@@ -111,7 +111,7 @@ class Student(Person):
     def __init__(self, pid, year, pschool):
         self.school = pschool
         super().__init__(pid,year)
-        self.school = ""
+
 ```
 
 ```python
