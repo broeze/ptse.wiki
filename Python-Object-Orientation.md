@@ -135,10 +135,6 @@ Storing instances as other instance values:
 >>> s.name = 'haags'
 >>> s.place = 'delft'
 >>> stud = Student(1234,2005,s)
->>> stud.s
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-AttributeError: 'Student' object has no attribute 's'
 >>> stud.school
 <school.School object at 0x000001FF58ACE150>
 >>> stud.school.name
