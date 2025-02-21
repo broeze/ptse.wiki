@@ -91,5 +91,27 @@ Assume we have the following model:
 
 In this model:
 - Student is a subclass (child) of Person which means it inherits all characteristics of Person
+- Initialization of a Student involves the creation of a Person
+- Instances of Student inherit the features, attributes and operations, of Person
+- The implementation of the __init__() operation calls the __init__() operation of Person
+
+```python
+class Person(object):
+    def __init__(self, pid, year):
+        self.id = pid
+        self.__birthYear = year
+
+    def age(self):
+        return  datetime.now().year - self.__birthYear
+
+    def setBirthYear(self, year):
+        self.__birthYear = year
+
+class Student(Person):
+    def __init__(self, pid, year):
+        self.school = None
+        super().__init__(pid,year)
+        self.school = ""
+```
 
 
