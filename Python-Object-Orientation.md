@@ -55,4 +55,21 @@ class Person(object):
         self.__birthYear = year
 ```
 
+Applying:
 
+```python
+>>> p = Person(1234, 1968)
+>>> p.age()
+57
+>>> p.birthYear
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: 'Person' object has no attribute 'birthYear'. Did you mean: 'setBirthYear'?
+>>> p.__birthYear
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: 'Person' object has no attribute '__birthYear'. Did you mean: 'setBirthYear'?
+>>> p.setBirthYear(2015)
+>>> p.age()
+10
+```
