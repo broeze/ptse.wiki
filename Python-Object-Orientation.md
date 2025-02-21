@@ -1,3 +1,5 @@
+<img style="float:right;" width=100 src="https://www.ptse.nl/ptse-logo.png" align="right">
+
 # Introduction
 This is a tutorial on the basics of Object Oriented programming in Python.
 Key concepts of object oriented programming is:
