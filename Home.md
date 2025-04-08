@@ -1,4 +1,4 @@
-[[PTSE]](Professionals in <span style="color:red"> *Tools*</span> for systems Engineering)
+[[PTSE]] (Professionals in*Tools* for systems Engineering)
 
 [[Polarion REST API]](Polarion REST API)
 
