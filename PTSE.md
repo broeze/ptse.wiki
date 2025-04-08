@@ -10,6 +10,7 @@
 <details markdown='1'>
 <summary><h1>Strategy:</h1></summary>
 "Optimize the application of Systems Engineering Tools" by:
+
 * Providing Servies
 * Delivering software 
 </details>
@@ -33,11 +34,12 @@
 
 <details markdown='1'>
 <summary><h1>Application Areas:</h1></summary>
+
 * Migrations (data and solutions)
 * Reports
 </details>
 
 <details markdown='1'>
 <summary><h1>Scope:</h1></summary>
-<img width=80 src="https://www.ptse.nl/business.png" align="right">
+<img width=100% src="https://www.ptse.nl/business.png" align="right">
 
