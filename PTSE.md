@@ -42,4 +42,6 @@
 <details markdown='1'>
 <summary><h1>Scope:</h1></summary>
 <img width=100% src="https://www.ptse.nl/business.png" align="right">
-
+<details markdown='1'>
+<summary><h1>Widget:</h1></summary>
+<img width=100% src="https://www.ptse.nl/chart.png" align="right">
